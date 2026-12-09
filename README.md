@@ -136,6 +136,7 @@ A curated collection of useful design and frontend resources, organized by categ
 | [Sages Mask](https://sagesmask.com/) | A source of design mockups; review licensing and suitability before use. |
 | [YouWorkForThem](https://www.youworkforthem.com/) | A marketplace for fonts, graphics, photos, and design assets. |
 | [UltraMock](https://ultramock.io/) | A tool for creating animated product mockups. |
+| [Digital Scholar Facebook Ad Mockup Generator](https://digitalscholar.in/fb-ads-mockup/1/mockup-generator/index.html) | Free browser tool for previewing ad copy and images in Facebook-style layouts and downloading a mockup for design review. |
 
 ## AI Tools
 
