@@ -88,6 +88,7 @@ A curated collection of useful design and frontend resources, organized by categ
 | [daisyUI](https://daisyui.com/) | A Tailwind CSS component library with semantic, themeable UI components. |
 | [Origin UI / coss ui](https://coss.com/ui) | UI components built on Base UI; the original originui.com link now redirects here. |
 | [ReUI](https://reui.io/) | UI components and blocks for building applications with shadcn/ui. |
+| [Gelatin UI](https://gelatinui.com/) | Interactive previews of React components and blocks that can be added to a shadcn project. |
 
 ## Design Inspiration
 
