@@ -16,6 +16,7 @@ A curated collection of useful design and frontend resources, organized by categ
 | [Motion](https://motion.dev/) | A production-ready web animation library for JavaScript and modern frameworks. |
 | [Anime.js](https://animejs.com/) | A lightweight JavaScript animation library for CSS, SVG, DOM attributes, and objects. |
 | [Particles by Casberry](https://particles.casberry.in/) | An interactive 3D particle and WebGL playground. |
+| [WebGPU storm clouds](https://github.com/anriku-ventures/webgpu-storm-clouds) | An animated cloud background with a WGSL viewer. The renderer hides the canvas for reduced motion or when the GPU misses its frame budget. |
 | [Thinking Orbs](https://github.com/Jakubantalik/thinking-orbs) | Animated status loaders designed for AI agents and thinking states. |
 | [Magic UI](https://magicui.design/) | Animated UI components and effects for web interfaces. |
 | [Motion Primitives](https://motion-primitives.com/) | Customisable motion components built with Motion and Tailwind CSS. |
