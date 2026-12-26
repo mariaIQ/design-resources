@@ -43,6 +43,7 @@ A curated collection of useful design and frontend resources, organized by categ
 | Resource | Description |
 | --- | --- |
 | [Liquid Logo — Paper Design](https://github.com/paper-design/liquid-logo) | Turn logos into animated liquid metal using Paper Shaders. |
+| [DanceLogo](https://dancelogo.com/) | Animate an uploaded logo as a reveal or loop in the browser. Previews are free and downloads require a paid pass. |
 
 ## Icons
 
