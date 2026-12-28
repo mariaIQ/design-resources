@@ -2,6 +2,10 @@
 
 A curated collection of useful design and frontend resources, organized by category.
 
+## Motion Design
+
+[Motion Design Resources](motion-design/README.md) — 19 verified GitHub repositories for code-first animation, AI coding-agent skills, interactive vector assets, 3D, programmatic video and delivery, organised by use case.
+
 ## Animations
 
 | Resource | Description |
